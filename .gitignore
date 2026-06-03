@@ -1,4 +1,4 @@
 .env
 .env.*
 !.env.example
-wp-content/plugins/novamira-main/
+wp-content/plugins/
