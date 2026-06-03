@@ -1,0 +1,7 @@
+sudo chown -R $USER:www-data /home/zabeer/dev/office/lsgolf
+sudo find /home/zabeer/dev/office/lsgolf -type d -exec chmod 775 {} \;
+sudo find /home/zabeer/dev/office/lsgolf -type f -exec chmod 664 {} \;
+
+sudo chown -R 33:33 .
+docker compose restart wordpress
+
